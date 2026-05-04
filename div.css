@@ -1,0 +1,22 @@
+div{
+    border: 3px blue solid;
+    margin-bottom: 1rem;
+    background-color: lightgoldenrodyellow;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    }
+.box1{
+    border-color:orange;
+    background-color: yellow;
+   }
+.box2 p{
+    border: 2px solid green;
+  margin-top: 0;
+}
+h1{
+    margin-bottom: 0;
+    margin:0;
+}
+a, em ,strong{
+    border:2px solid blue;
+}
