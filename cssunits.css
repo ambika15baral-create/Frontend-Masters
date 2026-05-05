@@ -1,0 +1,43 @@
+body{
+    
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1{
+    background-color: green;
+    padding: 1rem;
+}
+p{
+    background-color: blue;
+    padding: 1rem;
+}
+nav{
+    border: 0x solid red;
+}
+nav ul{
+    list-style-type: none;
+    border:0px dotted blue;
+    padding: 0;
+    margin: 0;
+}
+nav li{
+    border:3px solid yellow;
+    width:10rem;
+    background-color:red;
+    text-align: center;
+    margin-bottom:1rem;
+}
+nav a{
+    border: 3px dotted white;
+    font-size: 1.5rem;
+    color:white;
+    font-weight:bold; 
+    text-decoration:none;
+    display:block;
+    padding:0.5rem;
+}
+
+nav a:hover {
+    background-color:white;
+    color:red;
+}
+
